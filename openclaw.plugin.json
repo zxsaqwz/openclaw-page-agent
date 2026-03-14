@@ -1,0 +1,59 @@
+{
+  "id": "page-agent",
+  "name": "Page Agent",
+  "description": "Integration with Page Agent Chrome Extension - The GUI Agent Living in Your Webpage",
+  "version": "0.2.0",
+  "kind": "tools",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "baseURL": {
+        "type": "string",
+        "description": "LLM API base URL (e.g., https://api.openai.com/v1, https://dashscope.aliyuncs.com/compatible-mode/v1)"
+      },
+      "apiKey": {
+        "type": "string",
+        "description": "LLM API key",
+        "sensitive": true
+      },
+      "model": {
+        "type": "string",
+        "description": "LLM model name (e.g., gpt-5.2, qwen3.5-plus, claude-sonnet-4.5)"
+      },
+      "extensionToken": {
+        "type": "string",
+        "description": "Page Agent Chrome Extension auth token (from extension settings)",
+        "sensitive": true
+      },
+      "defaultBrowser": {
+        "type": "string",
+        "enum": ["chrome", "firefox", "edge"],
+        "description": "Default browser to use"
+      },
+      "headless": {
+        "type": "boolean",
+        "description": "Run browser in headless mode",
+        "default": true
+      }
+    }
+  },
+  "uiHints": {
+    "baseURL": {
+      "label": "LLM API Base URL",
+      "placeholder": "https://api.openai.com/v1"
+    },
+    "apiKey": {
+      "label": "LLM API Key",
+      "placeholder": "sk-..."
+    },
+    "model": {
+      "label": "LLM Model",
+      "placeholder": "gpt-5.2"
+    },
+    "extensionToken": {
+      "label": "Chrome Extension Token",
+      "placeholder": "From Page Agent extension settings"
+    }
+  }
+}

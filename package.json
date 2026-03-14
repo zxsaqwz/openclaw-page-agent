@@ -1,0 +1,27 @@
+{
+  "name": "page-agent",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin for Page Agent - The GUI Agent Living in Your Webpage",
+  "type": "module",
+  "main": "index.ts",
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "page-agent",
+    "browser-automation",
+    "gui-agent",
+    "web-automation"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.48",
+    "page-agent": "^1.5.6",
+    "playwright": "^1.58.2"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
